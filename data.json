@@ -1,0 +1,151 @@
+{
+  "restaurant": {
+    "name": "BOSTON",
+    "tagline": "Fast Food, Serious Flavor",
+    "currency": "DA"
+  },
+  "categories": [
+    { "id": "pizzas",   "label": "Pizzas",   "icon": "🍕" },
+    { "id": "burgers",  "label": "Burgers",  "icon": "🍔" },
+    { "id": "tacos",    "label": "Tacos",    "icon": "🌮" },
+    { "id": "drinks",   "label": "Drinks",   "icon": "🥤" },
+    { "id": "desserts", "label": "Desserts", "icon": "🍰" }
+  ],
+  "items": [
+    {
+      "id": "pz-001",
+      "category": "pizzas",
+      "name": "Boston ",
+      "description": "Spicy pepperoni, jalapeños, mozzarella, smoked chili oil, tomato base.",
+      "price": 950,
+      "image": "images/pizza-inferno.jpg",
+      "badge": "Best Seller"
+    },
+    {
+      "id": "pz-002",
+      "category": "pizzas",
+      "name": "Four Cheese Gold",
+      "description": "Mozzarella, gorgonzola, parmesan, cheddar, honey drizzle, black pepper.",
+      "price": 1050,
+      "image": "images/pizza-fourcheese.jpg",
+      "badge": ""
+    },
+    {
+      "id": "pz-003",
+      "category": "pizzas",
+      "name": "Smoky BBQ Chicken",
+      "description": "Grilled chicken, red onions, BBQ sauce, mozzarella, fresh coriander.",
+      "price": 990,
+      "image": "",
+      "badge": "New"
+    },
+    {
+      "id": "bg-001",
+      "category": "burgers",
+      "name": "Double Trouble",
+      "description": "Two beef patties, cheddar, caramelized onions, house sauce, brioche bun.",
+      "price": 780,
+      "image": "images/burger-double.jpg",
+      "badge": "Best Seller"
+    },
+    {
+      "id": "bg-002",
+      "category": "burgers",
+      "name": "Crispy Chicken Amber",
+      "description": "Fried chicken thigh, pickles, amber honey-mustard, slaw, toasted bun.",
+      "price": 650,
+      "image": "",
+      "badge": ""
+    },
+    {
+      "id": "bg-003",
+      "category": "burgers",
+      "name": "Smokehouse BBQ",
+      "description": "Beef patty, smoked bacon, onion rings, BBQ glaze, cheddar, gherkins.",
+      "price": 820,
+      "image": "images/burger-smokehouse.jpg",
+      "badge": "Spicy"
+    },
+    {
+      "id": "tc-001",
+      "category": "tacos",
+      "name": "Gold Steak Taco",
+      "description": "Grilled steak strips, guacamole, pico de gallo, lime crema, corn tortilla.",
+      "price": 620,
+      "image": "",
+      "badge": ""
+    },
+    {
+      "id": "tc-002",
+      "category": "tacos",
+      "name": "Crispy Chicken Taco",
+      "description": "Crispy chicken, red cabbage slaw, chipotle mayo, fresh cilantro.",
+      "price": 580,
+      "image": "images/taco-chicken.jpg",
+      "badge": "New"
+    },
+    {
+      "id": "tc-003",
+      "category": "tacos",
+      "name": "Spicy Shrimp Taco",
+      "description": "Chili-lime shrimp, mango salsa, avocado, jalapeño, soft tortilla.",
+      "price": 690,
+      "image": "",
+      "badge": "Spicy"
+    },
+    {
+      "id": "dr-001",
+      "category": "drinks",
+      "name": "Amber Citrus Soda",
+      "description": "House-made orange & ginger soda, served ice cold.",
+      "price": 220,
+      "image": "images/drink-citrus.jpg",
+      "badge": ""
+    },
+    {
+      "id": "dr-002",
+      "category": "drinks",
+      "name": "Classic Milkshake",
+      "description": "Vanilla bean milkshake topped with whipped cream and caramel drizzle.",
+      "price": 380,
+      "image": "",
+      "badge": "Best Seller"
+    },
+    {
+      "id": "dr-003",
+      "category": "drinks",
+      "name": "Iced Boston Lemonade",
+      "description": "Fresh lemon, mint leaves, a touch of gold honey, served over ice.",
+      "price": 260,
+      "image": "images/drink-lemonade.jpg",
+      "badge": ""
+    },
+    {
+      "id": "ds-001",
+      "category": "desserts",
+      "name": "Molten Chocolate Cake",
+      "description": "Warm chocolate lava cake, vanilla ice cream, gold caramel drizzle.",
+      "price": 480,
+      "image": "images/dessert-lava.jpg",
+      "badge": "Best Seller"
+    },
+    {
+      "id": "ds-002",
+      "category": "desserts",
+      "name": "Churros & Dip",
+      "description": "Cinnamon-sugar churros served with rich amber caramel dipping sauce.",
+      "price": 400,
+      "image": "",
+      "badge": "New"
+    },
+    {
+      "id": "ds-003",
+      "category": "desserts",
+      "name": "Red Velvet Cheesecake",
+      "description": "Creamy cheesecake swirled with red velvet, cream cheese frosting.",
+      "price": 450,
+      "image": "images/dessert-redvelvet.jpg",
+      "badge": ""
+    }
+  ]
+}
